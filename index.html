@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Roadmap Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚀 Career Roadmap Generator</h1>
+
+        <p>
+            Helping Students Choose the Right Career Path
+        </p>
+
+        <br>
+
+        <h3>🎓 Select Your Branch</h3>
+
+        <select id="branch">
+
+            <option value="">
+                Select Branch
+            </option>
+
+            <option value="cse">
+                Computer Science Engineering
+            </option>
+
+            <option value="ece">
+                Electronics & Communication Engineering
+            </option>
+
+            <option value="eee">
+                Electrical & Electronics Engineering
+            </option>
+
+            <option value="mech">
+                Mechanical Engineering
+            </option>
+
+            <option value="civil">
+                Civil Engineering
+            </option>
+
+            <option value="other">
+                Other Branches
+            </option>
+
+        </select>
+
+        <h3>💼 Select Your Career</h3>
+
+        <select id="career">
+
+            <option value="">
+                Select Career
+            </option>
+
+            <option value="web">
+                Web Development
+            </option>
+
+            <option value="data">
+                Data Science
+            </option>
+
+            <option value="cloud">
+                Cloud Computing
+            </option>
+
+            <option value="cyber">
+                Cyber Security
+            </option>
+
+            <option value="ai">
+                AI & ML
+            </option>
+
+        </select>
+
+        <br>
+
+        <button onclick="generateRoadmap()">
+            Generate Roadmap
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <footer>
+        Career Roadmap Generator © 2026
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
